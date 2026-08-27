@@ -1,0 +1,74 @@
+[
+  {
+    "scene_id": 1,
+    "narration": "在一个寒冷的冬夜，卖火柴的小女孩赤脚走在雪地上。她穿着破旧的衣服，手里拿着一盒未售出的火柴。",
+    "subtitle": "一个寒冷的夜晚，小女孩在街上走着...",
+    "image_prompt": "一个小女孩在雪地里行走，周围是城市的夜景，天空中飘着雪花。她穿着破旧的衣服，手里拿着一盒火柴。背景色调冷暗。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_1.mp3",
+    "duration": 5,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_1.png"
+  },
+  {
+    "scene_id": 2,
+    "narration": "她轻声询问路过的行人是否需要火柴，但人们裹紧大衣匆匆走过，没有人停下脚步。寒风刺骨，她的手冻得通红。",
+    "subtitle": "没有人愿意停下买她的火柴...",
+    "image_prompt": "繁华的城市街道，行人们穿着厚实的冬衣匆匆走过，没有人注意角落里的小女孩。她伸出冻红的小手，眼神带着期待又失落。背景是冷色调的雪夜街景，路灯昏黄。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_2.mp3",
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_2.png",
+    "duration": 5
+  },
+  {
+    "scene_id": 3,
+    "narration": "寒冷驱使下，她擦亮了第一根火柴。在微弱的火光中，她仿佛看到了一个暖炉。",
+    "subtitle": "小女孩擦亮了第一根火柴...",
+    "image_prompt": "一个小女孩蹲在墙角，手中握着一根点燃的火柴，眼前出现了一个暖炉的幻象。色调由冷转暖，表现出温暖的感觉。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_3.mp3",
+    "duration": 4,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_3.png"
+  },
+  {
+    "scene_id": 4,
+    "narration": "接着，她又擦亮了第二根火柴。这次，她看到了一只烤鹅，似乎可以闻到香味。",
+    "subtitle": "小女孩擦亮了第二根火柴...",
+    "image_prompt": "小女孩坐在雪地里，手中拿着另一根点燃的火柴，眼前浮现出一只美味的烤鹅。背景色调变暖，充满食欲诱惑。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_4.mp3",
+    "duration": 4,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_4.png"
+  },
+  {
+    "scene_id": 5,
+    "narration": "然后，她点燃了第三根火柴。在这次幻觉中，她看到了一棵装饰精美的圣诞树。",
+    "subtitle": "小女孩擦亮了第三根火柴...",
+    "image_prompt": "小女孩凝视着手中燃烧的火柴，眼前出现了温馨的圣诞树景象。树上挂满了彩灯和礼物，背景色调温暖明亮。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_5.mp3",
+    "duration": 4,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_5.png"
+  },
+  {
+    "scene_id": 6,
+    "narration": "第四次，她点燃了最后一根火柴。这时，她看到了已故的祖母，这是她唯一疼爱她的人。",
+    "subtitle": "小女孩擦亮了第四根火柴...",
+    "image_prompt": "小女孩泪眼汪汪地看着最后这根火柴，眼前浮现出了慈祥的祖母形象。整个画面散发出柔和而温暖的光芒。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_6.mp3",
+    "duration": 5,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_6.png"
+  },
+  {
+    "scene_id": 7,
+    "narration": "为了留住奶奶，她一把抓起所有的火柴，全部点燃。祖母温柔地拥抱着她，带她飞向天空。",
+    "subtitle": "小女孩擦亮了所有火柴...",
+    "image_prompt": "小女孩紧紧抓住一大把点燃的火柴，祖母出现在她身边，两人被温暖的光芒包围，并缓缓升空。背景是深蓝色的夜空，星星闪烁。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_7.mp3",
+    "duration": 5,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_7.png"
+  },
+  {
+    "scene_id": 8,
+    "narration": "第二天清晨，人们发现小女孩躺在街角，已经冻死了。但她脸上带着微笑，好像在梦中见到了幸福。",
+    "subtitle": "清晨，人们发现了小女孩...",
+    "image_prompt": "清晨的第一缕阳光照耀在街头，小女孩静静地躺在那里，面容安详，嘴角挂着一丝微笑。周围散落着燃尽的火柴棍，雪花覆盖了一切。背景色调恢复为冷暗。",
+    "audio_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\audio\\scene_8.mp3",
+    "duration": 6,
+    "image_file": "C:\\Users\\95891\\opencode project\\my python project\\assets\\images\\scene_8.png"
+  }
+]
